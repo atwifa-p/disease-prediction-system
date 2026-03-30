@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Diabetes Prediction System</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    width:420px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+p{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:#667eea;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5a67d8;
+}
+
+.result{
+    margin-top:20px;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+    font-size:12px;
+    color:gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Diabetes Prediction</h1>
+<p>Machine Learning based Health Prediction</p>
+
+<form action="/predict" method="post">
+
+<input type="number" name="Pregnancies" placeholder="Pregnancies" required>
+<input type="number" name="Glucose" placeholder="Glucose Level" required>
+<input type="number" name="BloodPressure" placeholder="Blood Pressure" required>
+<input type="number" name="SkinThickness" placeholder="Skin Thickness" required>
+<input type="number" name="Insulin" placeholder="Insulin Level" required>
+<input type="number" step="any" name="BMI" placeholder="BMI" required>
+<input type="number" step="any" name="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" required>
+<input type="number" name="Age" placeholder="Age" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<div class="result">
+{{ prediction_text }}
+</div>
+
+<div class="footer">
+AI/ML Project | Created by Atwifa P
+</div>
+
+</div>
+
+</body>
+</html>
