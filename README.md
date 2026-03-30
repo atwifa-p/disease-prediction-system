@@ -6,6 +6,12 @@ A machine learning model is trained and deployed as a web application using Flas
 
 ---
 
+## 📸 Web App Preview
+
+![Web App Screenshot](screenshot.png)
+
+---
+
 ## 📊 Dataset
 - Pima Indians Diabetes Dataset
 - Contains medical attributes such as glucose level, BMI, age, etc.
@@ -48,6 +54,8 @@ The system predicts:
 ---
 
 ## 📁 Project Structure
+
+
 Disease-Prediction-System
 │
 ├── dataset
@@ -65,25 +73,39 @@ Disease-Prediction-System
 │
 ├── static
 │
+├── screenshot.png
 ├── app.py
 ├── requirements.txt
 └── README.md
+
 
 ---
 
 ## ▶️ How to Run the Project
 
 1. Clone the repository
+
+
 git clone https://github.com/atwifa-p/disease-prediction-system.git
 
+
 2. Install dependencies
+
+
 pip install -r requirements.txt
 
+
 3. Run the Flask app
+
+
 python app.py
 
+
 4. Open in browser
+
+
 http://127.0.0.1:5000
+
 
 ---
 
